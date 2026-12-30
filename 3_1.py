@@ -1,0 +1,7 @@
+print("Введите вид")
+vid = input()
+print("Введите возраст")
+age = input()
+print("Введите имя")
+name = input()
+print('Это', vid, 'по кличке "', name, '". Возраст:', age, 'года.')
