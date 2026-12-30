@@ -1,0 +1,7 @@
+a = int(input())
+b1 = int(a/10000)
+b2 = int((a/1000)%10)
+b3 = int((a/100)%10)
+b4 = int((a/10)%10)
+b5 = int(a%10)
+print(((b4**b5)*b3)/(b1-b2))
