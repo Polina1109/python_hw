@@ -1,0 +1,8 @@
+a = int(input())
+b = int(input())
+x_min = int(input())
+if a < x_min and b< x_min and a+b >= x_min: print(1)
+elif a >= x_min and b>=x_min: print(2)
+elif a >=x_min and b < x_min: print("Mike")
+elif b >=x_min and a < x_min: print("Ivan")
+elif a <x_min and b<x_min: print(0)
